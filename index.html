@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Worksheet: My First Resume</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2 { font-family: 'Poppins', sans-serif; }
+        .dashed-line { border-bottom: 2px dashed #cbd5e1; height: 32px; margin-bottom: 8px; }
+        @media print {
+            .no-print { display: none; }
+            body { background: white; }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 p-4 md:p-10">
+
+    <div class="max-w-4xl mx-auto bg-white p-8 md:p-12 border-2 border-slate-200 rounded-xl shadow-sm">
+        <!-- Header -->
+        <div class="flex justify-between items-start border-b-4 border-cyan-500 pb-6 mb-8">
+            <div>
+                <h1 class="text-3xl font-bold text-slate-900">My First Resume [Мое первое резюме]</h1>
+                <p class="text-cyan-600 font-semibold uppercase tracking-wider text-sm mt-1">School 303 — IT Cube Worksheet</p>
+            </div>
+            <div class="text-right no-print">
+                <button onclick="window.print()" class="bg-cyan-500 text-white px-4 py-2 rounded font-bold hover:bg-cyan-600">
+                    Print Worksheet [Печать]
+                </button>
+            </div>
+        </div>
+
+        <!-- Instructions -->
+        <div class="bg-cyan-50 p-4 rounded-lg mb-8 text-sm text-cyan-800 italic">
+            <strong>Task [Задание]:</strong> Fill in the sections below to create your draft resume. Use the words from our vocabulary list!
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+            <!-- Part 1: Contact -->
+            <div class="space-y-6">
+                <section>
+                    <h2 class="text-xl font-bold text-slate-800 mb-4 flex items-center gap-2">
+                        <span class="bg-slate-900 text-white w-8 h-8 rounded-full flex items-center justify-center text-sm">1</span>
+                        Contact Info [Контакты]
+                    </h2>
+                    <div class="space-y-4">
+                        <div>
+                            <label class="text-xs font-bold text-slate-400 uppercase">Full Name [Имя и фамилия]</label>
+                            <div class="dashed-line"></div>
+                        </div>
+                        <div>
+                            <label class="text-xs font-bold text-slate-400 uppercase">Phone or Email [Телефон или почта]</label>
+                            <div class="dashed-line"></div>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <h2 class="text-xl font-bold text-slate-800 mb-4 flex items-center gap-2">
+                        <span class="bg-slate-900 text-white w-8 h-8 rounded-full flex items-center justify-center text-sm">2</span>
+                        Skills [Навыки]
+                    </h2>
+                    <p class="text-xs text-slate-500 mb-4">Write 3 things you are good at [3 вещи, которые ты умеешь].</p>
+                    <div class="space-y-2">
+                        <div class="flex items-center gap-3">
+                            <span class="text-cyan-500">•</span>
+                            <div class="dashed-line flex-grow"></div>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <span class="text-cyan-500">•</span>
+                            <div class="dashed-line flex-grow"></div>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <span class="text-cyan-500">•</span>
+                            <div class="dashed-line flex-grow"></div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Part 2: Experience -->
+            <div class="space-y-6">
+                <section>
+                    <h2 class="text-xl font-bold text-slate-800 mb-4 flex items-center gap-2">
+                        <span class="bg-slate-900 text-white w-8 h-8 rounded-full flex items-center justify-center text-sm">3</span>
+                        Experience [Опыт]
+                    </h2>
+                    <p class="text-xs text-slate-500 mb-4 italic">Write 1 thing you <strong>did</strong> (Past Simple). Example: "I helped my teacher."</p>
+                    <div class="space-y-2">
+                        <div class="dashed-line"></div>
+                        <div class="dashed-line"></div>
+                        <div class="dashed-line"></div>
+                    </div>
+                </section>
+
+                <section class="mt-10 p-6 bg-slate-50 rounded-xl border border-slate-100">
+                    <h3 class="font-bold text-slate-900 mb-2 underline">Checklist [Проверка]:</h3>
+                    <ul class="text-xs space-y-2 text-slate-600">
+                        <li class="flex items-center gap-2"><input type="checkbox"> My name is at the top.</li>
+                        <li class="flex items-center gap-2"><input type="checkbox"> I have 3 skills listed.</li>
+                        <li class="flex items-center gap-2"><input type="checkbox"> I used <strong>-ed</strong> for my experience.</li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+
+        <div class="mt-12 pt-8 border-t border-slate-100 text-center">
+            <p class="text-xs text-slate-400">School 303 IT Cube — Technical English Masterclass</p>
+        </div>
+    </div>
+
+</body>
+</html>
